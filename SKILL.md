@@ -1,7 +1,7 @@
 ---
 name: skill-nitpicker
 description: Reviews another skill (a SKILL.md and its bundled files) for effectiveness, using text analysis plus simulated test runs. Finds weak or ambiguous instructions, missing edge cases, triggering problems and structural issues, and proposes concrete rewrites. Use whenever the user asks to review, audit, evaluate, critique, debug or improve a skill, asks why a skill is not triggering or is behaving badly, or shares a SKILL.md and wants an opinion, even without saying "review". Not for writing a new skill from scratch.
-author: ludotexe
+author: "ludotexe (Lucas Ribeiro Batista)"
 license: MIT
 ---
 
